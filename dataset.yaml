@@ -1,0 +1,9 @@
+# Dataset configuration for IC defect detection
+path: d:/School/EECS 783/IC_Detection/new_dataset_split  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+
+# Classes
+names:
+  0: Defect_IC
+  1: Good_IC

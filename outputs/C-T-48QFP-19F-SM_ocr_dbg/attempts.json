@@ -1,0 +1,72 @@
+[
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 10.993721821933867,
+    "avg_conf": 0.45807174258057787,
+    "text": "103816 aaipy 019U 59 dus 0 @2 67"
+  },
+  {
+    "method": "standard_r180",
+    "rotation": 180,
+    "score": 8.66706799112533,
+    "avg_conf": 0.4815037772847406,
+    "text": "20 G00 68 nisto Xtbe IS"
+  },
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 8.48925834247523,
+    "avg_conf": 0.5305786464047019,
+    "text": "As1pX MS 55 00s 0 @2 67"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 7.618176170105889,
+    "avg_conf": 0.6925614700096263,
+    "text": "0 3 4 LJ 93 5 0 82"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 4.777641572037933,
+    "avg_conf": 0.7962735953396555,
+    "text": "3 3 9; 5 0 2"
+  },
+  {
+    "method": "inverted_r180",
+    "rotation": 180,
+    "score": 3.4533279610141063,
+    "avg_conf": 0.493332565859158,
+    "text": "IS g00 Si"
+  },
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 3.097478636793616,
+    "avg_conf": 0.6194957273587232,
+    "text": "3 9: 0 e 2"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 2.714671823781639,
+    "avg_conf": 0.33933397797270487,
+    "text": "37 Q0 67 02"
+  },
+  {
+    "method": "clahe_r270",
+    "rotation": 270,
+    "score": 2.6103167671076264,
+    "avg_conf": 0.3729023953010895,
+    "text": "320 6 6 92"
+  },
+  {
+    "method": "standard_r270",
+    "rotation": 270,
+    "score": 2.2238860400736673,
+    "avg_conf": 0.5559715100184168,
+    "text": "336 6"
+  }
+]

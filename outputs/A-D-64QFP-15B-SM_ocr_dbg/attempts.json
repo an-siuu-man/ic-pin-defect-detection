@@ -1,0 +1,72 @@
+[
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 1.8720815461087719,
+    "avg_conf": 0.6240271820362573,
+    "text": "41 2"
+  },
+  {
+    "method": "inverted_r270",
+    "rotation": 270,
+    "score": 1.7761922221703093,
+    "avg_conf": 0.5920640740567698,
+    "text": "14 3"
+  },
+  {
+    "method": "clahe_r180",
+    "rotation": 180,
+    "score": 1.5380913507216687,
+    "avg_conf": 0.3845228376804172,
+    "text": "Na Ko"
+  },
+  {
+    "method": "inverted_r180",
+    "rotation": 180,
+    "score": 0.8831843139423121,
+    "avg_conf": 0.8831843139423121,
+    "text": "4"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 0.8809775755074476,
+    "avg_conf": 0.8809775755074476,
+    "text": "2"
+  },
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 0.8591264486312866,
+    "avg_conf": 0.4295632243156433,
+    "text": "Gh ,"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 0.8199186905324183,
+    "avg_conf": 0.8199186905324183,
+    "text": "2"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 0.7743080909991408,
+    "avg_conf": 0.3871540454995704,
+    "text": "06"
+  },
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 0.4636838845231416,
+    "avg_conf": 0.2318419422615708,
+    "text": "6h"
+  },
+  {
+    "method": "clahe_r270",
+    "rotation": 270,
+    "score": 0.3282724601493534,
+    "avg_conf": 0.3282724601493534,
+    "text": "3"
+  }
+]

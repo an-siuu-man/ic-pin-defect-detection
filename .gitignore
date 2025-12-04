@@ -1,0 +1,9 @@
+hanvi/
+hanvi/*
+
+/__pycache__/
+/cache_files
+*.log
+*.tmp
+.DS_Store
+.vscode/

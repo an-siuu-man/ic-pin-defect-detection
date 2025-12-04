@@ -1,0 +1,72 @@
+[
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 13.995875097256631,
+    "avg_conf": 0.73662500511877,
+    "text": "032AEt6g3 ADC 0832CCN"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 13.987787047708874,
+    "avg_conf": 0.736199318300467,
+    "text": "OS2AET6G3 ADC 0832CCN"
+  },
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 9.943078837752896,
+    "avg_conf": 0.9943078837752897,
+    "text": "ADC 0832CCN"
+  },
+  {
+    "method": "clahe_r180",
+    "rotation": 180,
+    "score": 6.12287042736498,
+    "avg_conf": 0.3222563382823673,
+    "text": "N3jz880 Jov 83913v860"
+  },
+  {
+    "method": "inverted_r180",
+    "rotation": 180,
+    "score": 3.141620263893694,
+    "avg_conf": 0.26180168865780784,
+    "text": "Jov 8091.34286"
+  },
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 2.357417185602734,
+    "avg_conf": 0.7858057285342446,
+    "text": "8 03"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 2.3204654651878647,
+    "avg_conf": 0.773488488395955,
+    "text": "8 03"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 1.8740584604666863,
+    "avg_conf": 0.6246861534888954,
+    "text": "8 83"
+  },
+  {
+    "method": "standard_r270",
+    "rotation": 270,
+    "score": 1.5462408257034,
+    "avg_conf": 0.5154136085677999,
+    "text": "0 8 8"
+  },
+  {
+    "method": "clahe_r270",
+    "rotation": 270,
+    "score": 1.1872780518107762,
+    "avg_conf": 0.5936390259053881,
+    "text": "8 8"
+  }
+]

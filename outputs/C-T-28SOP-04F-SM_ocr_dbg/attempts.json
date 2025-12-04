@@ -1,0 +1,72 @@
+[
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 22.003441224204426,
+    "avg_conf": 0.6112067006723452,
+    "text": "CY8C27443 24PVXI TWN1927 8 0z CyP 613508 0 0"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 19.163694965127476,
+    "avg_conf": 0.6844176773259814,
+    "text": "Cy8C27443 24PVXI TWN+927 8 613508"
+  },
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 13.771767000917858,
+    "avg_conf": 0.6259894091326299,
+    "text": "CY8C27443 8 0z CyP 613508 0"
+  },
+  {
+    "method": "standard_r180",
+    "rotation": 180,
+    "score": 7.7193872436834745,
+    "avg_conf": 0.5513848031202482,
+    "text": "D 8 Lz6NML IXAdhz"
+  },
+  {
+    "method": "clahe_r180",
+    "rotation": 180,
+    "score": 7.265341874957976,
+    "avg_conf": 0.4843561249971984,
+    "text": "8oSet 9 z0 8 IXhdbz"
+  },
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 6.176112378281649,
+    "avg_conf": 0.7720140472852062,
+    "text": "0 33 8 1 3 0 0"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 5.174221201729797,
+    "avg_conf": 0.7391744573899709,
+    "text": "8 3 1 8 0 3 8"
+  },
+  {
+    "method": "inverted_r270",
+    "rotation": 270,
+    "score": 4.208074893659166,
+    "avg_conf": 0.701345815609861,
+    "text": "5 D 8 Ee 8"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 4.109724652957855,
+    "avg_conf": 0.8219449305915709,
+    "text": "8 1 3 0 2"
+  },
+  {
+    "method": "clahe_r270",
+    "rotation": 270,
+    "score": 2.6310557790729696,
+    "avg_conf": 0.8770185930243232,
+    "text": "0 8 8"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "image": "A-J-28SOP-01B-SM.png",
+  "ocr_ok": true,
+  "engine": "easyocr",
+  "method": "clahe_r0",
+  "rotation": 0,
+  "text": "E\nBS",
+  "details": [
+    {
+      "text": "E",
+      "confidence": 0.995,
+      "bbox": [
+        [
+          148,
+          330
+        ],
+        [
+          318,
+          330
+        ],
+        [
+          318,
+          518
+        ],
+        [
+          148,
+          518
+        ]
+      ]
+    },
+    {
+      "text": "BS",
+      "confidence": 0.839,
+      "bbox": [
+        [
+          1488,
+          389
+        ],
+        [
+          1692,
+          389
+        ],
+        [
+          1692,
+          533
+        ],
+        [
+          1488,
+          533
+        ]
+      ]
+    }
+  ]
+}

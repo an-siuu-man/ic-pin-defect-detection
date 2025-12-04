@@ -1,0 +1,72 @@
+[
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 15.094521220498729,
+    "avg_conf": 0.48692003937092676,
+    "text": "Stnjzf 103cstb 99juJ MYS 99 0na 677 0)2"
+  },
+  {
+    "method": "clahe_r180",
+    "rotation": 180,
+    "score": 13.129544281604762,
+    "avg_conf": 0.4862794178372134,
+    "text": "20K9 Buo 66 SaW nsto rnteb Jzenls"
+  },
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 12.834612156922894,
+    "avg_conf": 0.493638929112419,
+    "text": "StraZf 9ajuj 019u MYS 99 00r 67 @2"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 12.295739146970217,
+    "avg_conf": 0.5588972339531917,
+    "text": "Stn3zf 0194 MyS 93 009 677 0"
+  },
+  {
+    "method": "standard_r180",
+    "rotation": 180,
+    "score": 11.48334450025926,
+    "avg_conf": 0.4593337800103704,
+    "text": "Luo 66 SXV neto rnteb Jzenls 20"
+  },
+  {
+    "method": "inverted_r180",
+    "rotation": 180,
+    "score": 8.83871174689893,
+    "avg_conf": 0.5199242204058194,
+    "text": "20 66 SAV nsto Jzeuls"
+  },
+  {
+    "method": "standard_r270",
+    "rotation": 270,
+    "score": 6.050552206844326,
+    "avg_conf": 0.6722835785382585,
+    "text": "350 6 Eepe 2"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 5.1047793683728235,
+    "avg_conf": 0.6380974210466029,
+    "text": "93 834 2 32"
+  },
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 4.448888637332322,
+    "avg_conf": 0.8897777274664644,
+    "text": "93 93 2"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 4.428048409255476,
+    "avg_conf": 0.8856096818510952,
+    "text": "93 2 32"
+  }
+]

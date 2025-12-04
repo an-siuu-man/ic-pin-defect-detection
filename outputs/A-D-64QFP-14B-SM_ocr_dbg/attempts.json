@@ -1,0 +1,72 @@
+[
+  {
+    "method": "clahe_r270",
+    "rotation": 270,
+    "score": 4.08048440542174,
+    "avg_conf": 0.6800807342369567,
+    "text": "15 421 3"
+  },
+  {
+    "method": "clahe_r90",
+    "rotation": 90,
+    "score": 3.2236285739585613,
+    "avg_conf": 0.6447257147917123,
+    "text": "N X 131"
+  },
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 2.2779893269927824,
+    "avg_conf": 0.5694973317481956,
+    "text": "8G 6k"
+  },
+  {
+    "method": "inverted_r90",
+    "rotation": 90,
+    "score": 2.139430977371783,
+    "avg_conf": 0.5348577443429458,
+    "text": "1 1 iX"
+  },
+  {
+    "method": "standard_r90",
+    "rotation": 90,
+    "score": 1.623272487396969,
+    "avg_conf": 0.40581812184924226,
+    "text": "0 1|X 1"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 1.5340386309657674,
+    "avg_conf": 0.7670193154828837,
+    "text": "6h"
+  },
+  {
+    "method": "standard_r180",
+    "rotation": 180,
+    "score": 1.3182751154047052,
+    "avg_conf": 0.3295687788511763,
+    "text": "N 4 Ho"
+  },
+  {
+    "method": "inverted_r180",
+    "rotation": 180,
+    "score": 0.7737885210246986,
+    "avg_conf": 0.7737885210246986,
+    "text": "3"
+  },
+  {
+    "method": "clahe_r180",
+    "rotation": 180,
+    "score": 0.5627647600350835,
+    "avg_conf": 0.28138238001754173,
+    "text": "Nz"
+  },
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 0.48651566243938865,
+    "avg_conf": 0.24325783121969433,
+    "text": "6h"
+  }
+]

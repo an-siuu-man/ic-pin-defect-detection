@@ -1,0 +1,37 @@
+[
+  {
+    "method": "clahe_r0",
+    "rotation": 0,
+    "score": 2.7513858191854883,
+    "avg_conf": 0.9171286063951628,
+    "text": "E BS"
+  },
+  {
+    "method": "inverted_r0",
+    "rotation": 0,
+    "score": 1.5133900554510098,
+    "avg_conf": 0.7566950277255049,
+    "text": "RS"
+  },
+  {
+    "method": "standard_r270",
+    "rotation": 270,
+    "score": 0.8952473883180587,
+    "avg_conf": 0.44762369415902936,
+    "text": "LJ"
+  },
+  {
+    "method": "binary_r270",
+    "rotation": 270,
+    "score": 0.5163585978385186,
+    "avg_conf": 0.5163585978385186,
+    "text": "U"
+  },
+  {
+    "method": "standard_r0",
+    "rotation": 0,
+    "score": 0.47612082958221436,
+    "avg_conf": 0.47612082958221436,
+    "text": "R $"
+  }
+]
